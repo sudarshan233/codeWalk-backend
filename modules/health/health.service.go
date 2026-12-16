@@ -2,8 +2,10 @@ package health
 
 import "context"
 
+// Status is the result of a health check.
 type Status string
 
+// The possible health check results.
 const (
 	StatusOK          Status = "ok"
 	StatusUnavailable Status = "unavailable"
@@ -19,6 +21,7 @@ type Service struct {
 	repo Pinger
 }
 
+// NewService returns a Service that checks health through repo.
 func NewService(repo Pinger) *Service {
 	return &Service{repo: repo}
 }

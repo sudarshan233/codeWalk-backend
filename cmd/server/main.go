@@ -1,3 +1,4 @@
+// Command server starts the codeWalk HTTP API on port 8080.
 package main
 
 import (
