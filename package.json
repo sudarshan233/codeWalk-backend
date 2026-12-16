@@ -1,0 +1,13 @@
+{
+  "name": "codewalk-api",
+  "version": "1.0.0",
+  "description": "codeWalk API contract: openapi.yaml and the TypeScript types made from it.",
+  "private": true,
+  "license": "UNLICENSED",
+  "types": "api/generated/types.d.ts",
+  "files": ["api/openapi.yaml", "api/generated/types.d.ts"],
+  "packageManager": "bun@1.4.2",
+  "devDependencies": {
+    "openapi-typescript": "^7.13.0"
+  }
+}

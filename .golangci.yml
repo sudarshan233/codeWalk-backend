@@ -1,0 +1,17 @@
+version: "2"
+
+linters:
+  enable:
+    - gosec
+    - revive
+  exclusions:
+    paths:
+      - api/api.gen.go
+
+formatters:
+  enable:
+    - gofmt
+    - goimports
+  exclusions:
+    paths:
+      - api/api.gen.go
