@@ -33,3 +33,6 @@ func (s *Service) Check(ctx context.Context) Status {
 	}
 	return StatusOK
 }
+
+// unusedHelper is never called, so the unused linter must fail.
+func unusedHelper() int { return 1 }
