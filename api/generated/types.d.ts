@@ -25,10 +25,7 @@ export interface paths {
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
-        Health: {
-            /** @enum {string} */
-            status: "ok" | "unavailable";
-        };
+        Health: Record<string, never>;
     };
     responses: never;
     parameters: never;

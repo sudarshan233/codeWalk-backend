@@ -26,7 +26,7 @@ func NewController(service Checker) *Controller {
 // GetHealth handles GET /health: 200 when the service reports OK, 503 otherwise.
 func (c *Controller) GetHealth(ctx context.Context, _ api.GetHealthRequestObject) (api.GetHealthResponseObject, error) {
 	if c.service.Check(ctx) != StatusOK {
-		return api.GetHealth503JSONResponse{Status: api.Unavailable}, nil
+		return api.GetHealth503JSONResponse{}, nil
 	}
-	return api.GetHealth200JSONResponse{Status: api.Ok}, nil
+	return api.GetHealth200JSONResponse{}, nil
 }

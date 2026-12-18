@@ -13,31 +13,8 @@ import (
 	"github.com/oapi-codegen/runtime"
 )
 
-// Defines values for HealthStatus.
-const (
-	Ok          HealthStatus = "ok"
-	Unavailable HealthStatus = "unavailable"
-)
-
-// Valid indicates whether the value is a known member of the HealthStatus enum.
-func (e HealthStatus) Valid() bool {
-	switch e {
-	case Ok:
-		return true
-	case Unavailable:
-		return true
-	default:
-		return false
-	}
-}
-
 // Health defines model for Health.
-type Health struct {
-	Status HealthStatus `json:"status"`
-}
-
-// HealthStatus defines model for Health.Status.
-type HealthStatus string
+type Health = map[string]any
 
 // ServerInterface represents all server handlers.
 type ServerInterface interface {

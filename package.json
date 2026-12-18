@@ -1,6 +1,6 @@
 {
   "name": "codewalk-api",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "codeWalk API contract: openapi.yaml and the TypeScript types made from it.",
   "private": true,
   "license": "UNLICENSED",
