@@ -23,7 +23,7 @@ func TestGetHealth(t *testing.T) {
 		wantCode int
 		wantBody string
 	}{
-		{"healthy", StatusOK, http.StatusOK, `{"status":"ok"}`},
+		{"healthy", StatusOK, http.StatusOK, `{"status":"healthy"}`},
 		{"unavailable", StatusUnavailable, http.StatusServiceUnavailable, `{"status":"unavailable"}`},
 	}
 	for _, tt := range tests {
